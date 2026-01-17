@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style 2: Minimal & Clean</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            max-width: 480px;
+            width: 100%;
+            padding: 60px 40px;
+        }
+        .badge {
+            color: #9ca3af;
+            font-size: 11px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h1 {
+            font-size: 24px;
+            color: #111827;
+            margin-bottom: 40px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .option {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            font-size: 15px;
+            font-weight: 500;
+            color: #374151;
+        }
+        .option:hover {
+            border-color: #111827;
+            background: #f9fafb;
+        }
+        .progress {
+            display: flex;
+            gap: 6px;
+            margin-top: 50px;
+        }
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e5e7eb;
+        }
+        .dot.active { background: #111827; }
+        .label {
+            text-align: center;
+            margin-top: 40px;
+            padding: 12px;
+            border-top: 1px solid #e5e7eb;
+            color: #9ca3af;
+            font-size: 13px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="badge">Style 2: Minimal & Clean</div>
+        <h1>What's your ideal weekend morning?</h1>
+        <div class="option">Sleeping in, then a slow breakfast at home</div>
+        <div class="option">Up early for a workout or outdoor adventure</div>
+        <div class="option">Brunch with friends at a trendy spot</div>
+        <div class="option">Cozy couch time with a good book or show</div>
+        <div class="progress">
+            <div class="dot active"></div>
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div class="label">Clean, sophisticated, modern</div>
+    </div>
+</body>
+</html>
